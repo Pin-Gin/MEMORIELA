@@ -1,7 +1,8 @@
 # RIA_WALLPAPER_PROMPT — v1.0
 
 - 作成日: 2026-12-08 JST
-- 状態: PROVISIONAL / UNTESTED（統合初版。実生成・有料生成は未実施）
+- 状態: HISTORICAL / PROVISIONAL（v1.0方針の第1回探索試験3枚実施済み。移行基準未達。有料生成未実施）
+- 試験結果・作者評価・v1.1差分候補: [RIA_WALLPAPER_TEST_LOG.md](RIA_WALLPAPER_TEST_LOG.md)。光・机越しの構図は更新後の仕様正本を優先する。以下のv1.0プロンプト本文は比較用に保存し、改変しない。
 - Authority: [RIA_WALLPAPER_SPEC.md](RIA_WALLPAPER_SPEC.md) のFIXED項目を優先。本書はその実行用派生であり、凛愛の固有設定や正本を変更しない。
 - 最終出力: 1320 × 2868 px（幅×高さ、110:239）。Apple公式仕様確認済み。生成時のサイズは使用モデルの対応範囲に合わせる。
 - SFW厳守。一人一枚、一構図。別キャラクターを参照しない。
@@ -52,7 +53,7 @@ bright room, daylight, supplementary light, neon, RGB lighting, cosmetics, micro
 gore, blood, weapons, photorealism, live action, full CGI rendering, flat shading without volume, blurry face, low quality
 ```
 
-## 4. 生成・仕上げ手順（提案、未実施）
+## 4. 生成・仕上げ手順（v1.0時点の試験計画）
 
 1. 同一の参照画像・統合プロンプト・ネガティブ・モデル・設定・縦長比率を固定し、独立した3回の試験生成を行う（seedを制御できる場合は変える）。一人一枚、分割なし。利用者が許可した試験環境のみ使用し、勝手に有料サービスに課金しない。
 2. モデル名・バージョン、参照の有無、設定、出力寸法、seed（取得可能な場合）を記録。取得できない項目は未取得と記録する。
@@ -76,4 +77,4 @@ gore, blood, weapons, photorealism, live action, full CGI rendering, flat shadin
 | Lighting | 青白〜淡紫のモニター光のみ。顔・手が読め、黒衣装が黒つぶれしない |
 | Wallpaper | 一人一枚、全面描画、文字や枠なし。最終出力で瞳と時計の重なり・手指の欠けがない |
 
-初期試験の結果はすべてNOT RUN。課金実行の承認は未取得。
+第1回探索試験は3枚生成済み。背景・ハート瞳・接近感は概ね成立、髪・衣装・手・表情の仕様逸脱により移行基準未達。実際の内部プロンプト・参照適用・seedは未確認のため厳密な同条件比較ではない。詳細は [試験ログ](RIA_WALLPAPER_TEST_LOG.md) を参照。v1.1は未作成・未実行。課金実行の承認は未取得。
